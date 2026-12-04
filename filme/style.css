@@ -1,0 +1,598 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.logo h1,
+.footer-logo .logo h2 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+}
+
+
+header {
+    width: 100%;
+    height: 87px;
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 23px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F5B832;
+}
+
+#tema {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+#tema img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* PÁGINA DE FILMES */
+
+.pagina-catalogo {
+    padding: 30px 5% 130px;
+    background: #000000;
+}
+
+.titulo-catalogo {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 55px;
+    font-weight: 400;
+    margin-bottom: 85px;
+}
+
+
+.categoria {
+    margin-bottom: 65px;
+}
+
+.categoria h3 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+
+.lista-filmes {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+}
+
+.filme {
+    grid-column: span 3;
+    width: 100%;
+    min-width: 0;
+    background-color: #EEEEEE;
+    color: #000000;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.filme img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    transition: transform 0.3s;
+}
+
+.filme:hover img {
+    transform: scale(1.03);
+}
+
+
+.filme span {
+    min-height: 42px;
+    padding: 8px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #000000;
+}
+
+
+/* CARD DE INFORMAÇÕES */
+
+.fundo-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.fundo-modal.aberto {
+    display: flex;
+}
+
+/* CARD */
+
+.card-filme {
+    background-color: white;
+    color: black;
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 18px;
+    position: relative;
+}
+
+/* BOTÃO DE FECHAR */
+
+.fechar-card {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    z-index: 2;
+    border: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: black;
+    font-size: 25px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* TRAILER */
+
+.trailer-card {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: black;
+}
+
+.trailer-card iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* CONTEÚDO */
+
+.conteudo-card {
+    padding: 22px;
+}
+
+/* TÍTULO */
+
+.conteudo-card h2 {
+    font-size: 22px;
+    margin-bottom: 13px;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.informacoes-card span {
+    background-color: #eeeeee;
+    color: #333333;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* SINOPSE */
+
+.sinopse-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.sinopse-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* TEMA CLARO DO SITE */
+
+body.tema-claro .card-filme {
+    background-color: black;
+    color: white;
+}
+
+body.tema-claro .informacoes-card span {
+    background-color: #333333;
+    color: white;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 480px) {
+
+    .fundo-modal {
+        padding: 12px;
+    }
+
+    .card-filme {
+        max-height: 90vh;
+        border-radius: 14px;
+    }
+
+    .conteudo-card {
+        padding: 17px;
+    }
+
+    .conteudo-card h2 {
+        font-size: 19px;
+    }
+
+    .informacoes-card {
+        gap: 6px;
+    }
+
+    .informacoes-card span {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+
+    .sinopse-card p {
+        font-size: 13px;
+    }
+}
+
+
+/* RODAPÉ */
+
+footer {
+    width: 100%;
+    background-color: #291625;
+    border-radius: 25px 25px 0 0;
+    padding: 20px 5% 15px;
+}
+
+.footer-conteudo {
+    display: grid;
+    grid-template-columns: 30% 40% 30%;
+    padding: 0 0 20px;
+}
+
+.footer-logo,
+.footer-links,
+.footer-contato {
+    padding: 15px 35px;
+}
+
+.footer-links,
+.footer-contato {
+    border-left: 2px solid #B58B25;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-logo .logo {
+    margin-bottom: 25px;
+}
+
+.footer-logo p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+footer h3 {
+    color: #D5A34A;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-links a,
+.footer-contato a {
+    font-size: 12px;
+}
+
+.footer-links a:hover,
+.footer-contato a:hover {
+    color: #F5B832;
+}
+
+.footer-final {
+    border-top: 1px solid #B58B25;
+    padding-top: 10px;
+    font-size: 13px;
+    color: white;
+}
+
+/* TEMA CLARO */
+
+body.tema-claro {
+    background-color: white;
+    color: black;
+}
+
+body.tema-claro header {
+    background-color: white;
+}
+
+body.tema-claro nav a {
+    color: black;
+}
+
+body.tema-claro #tema {
+    border-color: black;
+}
+
+body.tema-claro .pagina-catalogo {
+    background: white;
+}
+
+body.tema-claro .card-filme {
+    background-color: black;
+    color: white;
+}
+
+body.tema-claro footer {
+    background-color: #291625;
+    color: rgb(255, 255, 255);
+}
+
+body.tema-claro .footer-final {
+    color: #ffffff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 4%;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .titulo-catalogo {
+        font-size: 45px;
+    }
+
+    .lista-filmes {
+        gap: 15px 12px;
+    }
+
+    .footer-conteudo {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-logo,
+    .footer-links,
+    .footer-contato {
+        padding: 15px;
+    }
+
+    .footer-links,
+    .footer-contato {
+        border-left: none;
+        border-top: 1px solid #B58B25;
+        padding-top: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header {
+        height: 75px;
+    }
+
+    .logo img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .logo h1 {
+        font-size: 15px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    #tema {
+        width: 28px;
+        height: 28px;
+    }
+
+    .pagina-catalogo {
+        padding: 30px 5% 80px;
+    }
+
+    .titulo-catalogo {
+        font-size: 40px;
+        margin-bottom: 40px;
+    }
+
+    .categoria {
+        margin-bottom: 45px;
+    }
+
+    .categoria h3 {
+        font-size: 19px;
+    }
+
+    .lista-filmes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .filme span {
+        font-size: 12px;
+    }
+
+    .card-filme {
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .card-filme h2 {
+        font-size: 20px;
+    }
+
+    #sinopse-card {
+        font-size: 13px;
+    }
+}
+
+
+/* CARROSSEL NO CELULAR */
+
+@media (max-width: 480px) {
+
+    .lista-filmes {
+        display: flex;
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        gap: 15px;
+        padding-bottom: 12px;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .filme {
+        flex: 0 0 65%;
+        max-width: none;
+        scroll-snap-align: start;
+    }
+
+    .filme img {
+        width: 100%;
+        aspect-ratio: 2 / 3;
+        object-fit: cover;
+    }
+
+    .filme span {
+        font-size: 14px;
+        min-height: 50px;
+    }
+
+    /* ESCONDER BARRA DE ROLAGEM */
+
+    .lista-filmes::-webkit-scrollbar {
+        display: none;
+    }
+
+    .lista-filmes {
+        scrollbar-width: none;
+    }
+}
+
+/* MENU SEMPRE PRETO */
+header {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+body.tema-claro header {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+body.tema-claro header nav a {
+    color: #ffffff;
+}
+
+body.tema-claro header nav a:hover {
+    color: #F5B832;
+}
+
+body.tema-claro header #tema {
+    border-color: #ffffff;
+}

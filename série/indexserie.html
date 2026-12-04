@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+        <title>Séries | Que tal?</title>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="logo">
+                <img src="../img-início/logo.png" alt="Logo que tal?">
+                <h1>Que tal?</h1>
+            </div>
+
+            <nav>
+                <a href="../index.html">Início</a>
+                <a href="indexserie.html">Séries</a>
+                <a href="../filme/indexfilme.html">Filmes</a>
+
+                <button id="tema">
+                    <img src="../img-início/mudartema.png" alt="Mudar tema">
+                </button>
+            </nav>
+        </header>
+
+        <main class="pagina-catalogo">
+
+            <h2 class="titulo-catalogo">Séries</h2>
+
+            <section class="categoria">
+                <h3>Romance</h3>
+
+                <div class="lista-series">
+                    <button class="serie" data-serie="heartstopper">
+                        <img src="poster-serie/pr1.jpg" alt="Heartstopper">
+                        <span>Heartstopper</span>
+                    </button>
+
+                    <button class="serie" data-serie="greys-anatomy">
+                        <img src="poster-serie/pr2.jpg" alt="Grey's Anatomy">
+                        <span>Grey's Anatomy</span>
+                    </button>
+
+                    <button class="serie" data-serie="eu-nunca">
+                        <img src="poster-serie/pr3.jpg" alt="Eu Nunca">
+                        <span>Eu Nunca</span>
+                    </button>
+
+                    <button class="serie" data-serie="anne-with-an-e">
+                        <img src="poster-serie/pr4.jpg" alt="Anne with an E">
+                        <span>Anne with an E</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Comédia</h3>
+
+                <div class="lista-series">
+                    <button class="serie" data-serie="brooklyn-99">
+                        <img src="poster-serie/pc1.jpg" alt="Brooklyn 99">
+                        <span>Brooklyn 99</span>
+                    </button>
+
+                    <button class="serie" data-serie="friends">
+                        <img src="poster-serie/pc2.jpg" alt="Friends">
+                        <span>Friends</span>
+                    </button>
+
+                    <button class="serie" data-serie="the-office">
+                        <img src="poster-serie/pc3.jpg" alt="The Office">
+                        <span>The Office</span>
+                    </button>
+
+                    <button class="serie" data-serie="tapas-beijos">
+                        <img src="poster-serie/pc4.jpg" alt="Tapas & Beijos">
+                        <span>Tapas & Beijos</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Ação</h3>
+
+                <div class="lista-series">
+                    <button class="serie" data-serie="la-casa-de-papel">
+                        <img src="poster-serie/pa1.jpg" alt="La Casa de Papel">
+                        <span>La Casa de Papel</span>
+                    </button>
+
+                    <button class="serie" data-serie="vikings">
+                        <img src="poster-serie/pa2.jpg" alt="Vikings">
+                        <span>Vikings</span>
+                    </button>
+
+                    <button class="serie" data-serie="peaky-blinders">
+                        <img src="poster-serie/pa3.jpg" alt="Peaky Blinders">
+                        <span>Peaky Blinders</span>
+                    </button>
+
+                    <button class="serie" data-serie="arrow">
+                        <img src="poster-serie/pa4.jpg" alt="Arrow">
+                        <span>Arrow</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Terror</h3>
+
+                <div class="lista-series">
+                    <button class="serie" data-serie="american-horror-story">
+                        <img src="poster-serie/pt1.jpg" alt="American Horror Story">
+                        <span>American Horror Story</span>
+                    </button>
+
+                    <button class="serie" data-serie="bem-vindos-derry">
+                        <img src="poster-serie/pt2.jpg" alt="It: Bem-vindos a Derry">
+                        <span>It: Bem-vindos a Derry</span>
+                    </button>
+
+                    <button class="serie" data-serie="vampire-diaries">
+                        <img src="poster-serie/pt3.jpg" alt="The Vampire Diaries">
+                        <span>The Vampire Diaries</span>
+                    </button>
+
+                    <button class="serie" data-serie="marianne">
+                        <img src="poster-serie/pt4.jpg" alt="Marianne">
+                        <span>Marianne</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Ficção científica</h3>
+
+                <div class="lista-series">
+                    <button class="serie" data-serie="stranger-things">
+                        <img src="poster-serie/pf1.jpg" alt="Stranger Things">
+                        <span>Stranger Things</span>
+                    </button>
+
+                    <button class="serie" data-serie="the-last-of-us">
+                        <img src="poster-serie/pf2.jpg" alt="The Last of Us">
+                        <span>The Last of Us</span>
+                    </button>
+
+                    <button class="serie" data-serie="dark">
+                        <img src="poster-serie/pf3.jpg" alt="Dark">
+                        <span>Dark</span>
+                    </button>
+
+                    <button class="serie" data-serie="black-mirror">
+                        <img src="poster-serie/pf4.jpg" alt="Black Mirror">
+                        <span>Black Mirror</span>
+                    </button>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- CARD DE INFORMAÇÕES -->
+        <div class="fundo-modal" id="modal-serie">
+
+            <div class="card-serie">
+
+                <!-- Botão para fechar -->
+                <button class="fechar-card" id="fechar-card">X</button>
+
+                <!-- Trailer da série -->
+                <div class="trailer-card">
+                    <iframe
+                        id="trailer-serie"
+                        src=""
+                        title="Trailer da série"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <!-- Informações -->
+                <div class="conteudo-card">
+
+                    <h2 id="titulo-card"></h2>
+
+                    <div class="informacoes-card" id="informacoes-card">
+
+                        <span id="classificacao-card"></span>
+
+                        <span id="temporadas-card"></span>
+
+                        <span id="episodios-card"></span>
+
+                        <span id="genero-card"></span>
+
+                    </div>
+
+                    <!-- Sinopse -->
+                    <div class="sinopse-card">
+
+                        <h3>Sinopse</h3>
+
+                        <p id="sinopse-card"></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <footer id="sobre">
+
+            <div class="footer-conteudo">
+
+                <div class="footer-logo">
+                    <div class="logo">
+                        <img src="../img-início/logo.png" alt="Logo Que tal?">
+                        <h2>Que tal?</h2>
+                    </div>
+
+                    <p>
+                        Não sabe o que assistir?<br>
+                        A gente te ajuda a encontrar<br>
+                        sua próxima história favorita.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Navegação</h3>
+                    <a href="../index.html">Início</a>
+                    <a href="../filme/indexfilme.html">Filmes</a>
+                    <a href="indexserie.html">Séries</a>
+                </div>
+
+                <div class="footer-contato">
+                    <h3>Contato</h3>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=quetaloficial2026@gmail.com" target="_blank">
+                        Fale conosco
+                    </a>
+                    <a href="https://jdaniel-git.github.io/Projeto-1---Autoria-web/">Quem somos?</a>
+                </div>
+
+            </div>
+
+            <div class="footer-final">
+                <p>Desenvolvido por <strong>Joaquim Daniel e Emily Nunes</strong></p>
+            </div>
+
+        </footer>
+
+        <script src="serie.js"></script>
+
+    </body>
+</html>

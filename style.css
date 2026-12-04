@@ -1,0 +1,407 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* FONTE DA LOGO */
+.logo h1,
+.footer-logo .logo h2 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+}
+
+/* MENU */
+header {
+    width: 100%;
+    height: 87px;
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 23px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F5B832;
+}
+
+#tema {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+#tema img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* BANNER */
+.banner {
+    width: 100%;
+    height: 545px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: #290625;
+}
+
+.banner > img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    top: 0;
+    left: 0;
+}
+
+.banner-texto {
+    position: relative;
+    z-index: 1;
+    width: 52%;
+    padding-left: 2.5%;
+}
+
+.banner-texto h2 {
+    font-size: clamp(40px, 6vw, 90px);
+    line-height: 1.2;
+    margin-bottom: 55px;
+    font-weight: bold;
+}
+
+.banner-texto h2 span {
+    color: #FFB732;
+}
+
+.banner-texto p {
+    font-size: 23px;
+    max-width: 380px;
+    line-height: 1.4;
+}
+
+/* ÁREA DE ESCOLHA */
+.escolha {
+    min-height: 680px;
+    padding: 65px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background: transparent;
+}
+
+.escolha h2 {
+    color: #ffffff;
+    font-size: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.botões-escolha {
+    background-color: #E3D0CE;
+    width: 100%;
+    max-width: 860px;
+    min-height: 327px;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 35px;
+}
+
+/* BOTÕES */
+.botao {
+    width: 100%;
+    max-width: 705px;
+    min-height: 100px;
+    background-color: #291625;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.botao img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.botao span {
+    border: 1px solid white;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.botao:hover {
+    background-color: #493044;
+}
+
+/* RODAPÉ */
+footer {
+    width: 100%;
+    background-color: #291625;
+    border-radius: 25px 25px 0 0;
+    padding: 20px 5% 15px;
+}
+
+.footer-conteudo {
+    display: grid;
+    grid-template-columns: 30% 40% 30%;
+    padding: 0 0 20px;
+}
+
+.footer-logo,
+.footer-links,
+.footer-contato {
+    padding: 15px 35px;
+}
+
+.footer-links,
+.footer-contato {
+    border-left: 2px solid #B58B25;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-logo .logo {
+    margin-bottom: 25px;
+}
+
+.footer-logo p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+footer h3 {
+    color: #D5A34A;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-links a,
+.footer-contato a {
+    font-size: 12px;
+}
+
+.footer-links a:hover,
+.footer-contato a:hover {
+    color: #F5B832;
+}
+
+.footer-final {
+    border-top: 1px solid #B58B25;
+    padding-top: 10px;
+    font-size: 13px;
+    color: #B9AAB5;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 4%;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .banner {
+        height: 420px;
+    }
+
+    .banner-texto {
+        width: 65%;
+        padding-left: 5%;
+    }
+
+    .banner-texto h2 {
+        font-size: 45px;
+        margin-bottom: 25px;
+    }
+
+    .banner-texto p {
+        font-size: 16px;
+    }
+
+    .escolha {
+        min-height: 550px;
+        padding: 50px 5%;
+    }
+
+    .escolha h2 {
+        font-size: 28px;
+    }
+
+    .botões-escolha {
+        min-height: 280px;
+        padding: 20px;
+    }
+
+    .botao {
+        font-size: 21px;
+        min-height: 80px;
+    }
+
+    .footer-conteudo {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-logo,
+    .footer-links,
+    .footer-contato {
+        padding: 15px;
+    }
+
+    .footer-links,
+    .footer-contato {
+        border-left: none;
+        border-top: 1px solid #B58B25;
+        padding-top: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header {
+        height: 75px;
+    }
+
+    .logo img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .logo h1 {
+        font-size: 15px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    #tema {
+        width: 28px;
+        height: 28px;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .banner-texto {
+        width: 75%;
+    }
+
+    .banner-texto h2 {
+        font-size: 35px;
+    }
+
+    .banner-texto p {
+        font-size: 14px;
+    }
+
+    .escolha h2 {
+        font-size: 23px;
+    }
+
+    .botao {
+        font-size: 18px;
+        min-height: 70px;
+    }
+
+    .botao img {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* FUNDO DO SITE - TEMA ESCURO */
+body,
+main,
+.escolha {
+    background: #000000;
+}
+
+/* FUNDO DO SITE - TEMA CLARO */
+body.tema-claro,
+body.tema-claro main,
+body.tema-claro .escolha {
+    background: #FFFFFF;
+}
+
+body.tema-claro .escolha h2 {
+    color: #000000;
+}

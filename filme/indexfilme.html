@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+        <title>Filmes | Que tal?</title>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="logo">
+                <img src="../img-início/logo.png" alt="Logo que tal?">
+                <h1>Que tal?</h1>
+            </div>
+
+            <nav>
+                <a href="../index.html">Início</a>
+                <a href="../série/indexserie.html">Séries</a>
+                <a href="indexfilme.html">Filmes</a>
+
+                <button id="tema">
+                    <img src="../img-início/mudartema.png" alt="Mudar tema">
+                </button>
+            </nav>
+        </header>
+
+        <main class="pagina-catalogo">
+
+            <h2 class="titulo-catalogo">Filmes</h2>
+
+            <section class="categoria">
+                <h3>Romance</h3>
+
+                <div class="lista-filmes">
+                    <button class="filme" data-filme="como-eu-era">
+                        <img src="poster-filmes/pr1.jpg" alt="Como Eu Era Antes de Você">
+                        <span>Como eu era antes de você</span>
+                    </button>
+
+                    <button class="filme" data-filme="culpa-estrelas">
+                        <img src="poster-filmes/pr2.jpg" alt="A Culpa é das Estrelas">
+                        <span>A culpa é das estrelas</span>
+                    </button>
+
+                    <button class="filme" data-filme="10-coisas">
+                        <img src="poster-filmes/pr3.jpg" alt="10 Coisas que Eu Odeio em Você">
+                        <span>10 coisas que eu odeio em você</span>
+                    </button>
+
+                    <button class="filme" data-filme="diario-paixao">
+                        <img src="poster-filmes/pr4.jpg" alt="Diário de uma Paixão">
+                        <span>Diário de uma paixão</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Comédia</h3>
+
+                <div class="lista-filmes">
+                    <button class="filme" data-filme="esqueceram">
+                        <img src="poster-filmes/pc1.jpg" alt="Esqueceram de Mim">
+                        <span>Esqueceram de mim</span>
+                    </button>
+
+                    <button class="filme" data-filme="guardioes">
+                        <img src="poster-filmes/pc2.jpg" alt="Guardiões da Galáxia">
+                        <span>Guardiões da galáxia</span>
+                    </button>
+
+                    <button class="filme" data-filme="meninas-malvadas">
+                        <img src="poster-filmes/pc3.jpg" alt="Meninas Malvadas">
+                        <span>Meninas malvadas</span>
+                    </button>
+
+                    <button class="filme" data-filme="gente-grande">
+                        <img src="poster-filmes/pc4.jpg" alt="Gente Grande">
+                        <span>Gente grande</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Ação</h3>
+
+                <div class="lista-filmes">
+                    <button class="filme" data-filme="jogos-vorazes">
+                        <img src="poster-filmes/pa1.jpg" alt="Jogos Vorazes: Em Chamas">
+                        <span>Jogos Vorazes: Em Chamas</span>
+                    </button>
+
+                    <button class="filme" data-filme="vingadores">
+                        <img src="poster-filmes/pa2.jpg" alt="Os Vingadores">
+                        <span>Os Vingadores</span>
+                    </button>
+
+                    <button class="filme" data-filme="xmen">
+                        <img src="poster-filmes/pa3.jpg" alt="X-Men 2">
+                        <span>X-Men 2</span>
+                    </button>
+
+                    <button class="filme" data-filme="homem-ferro">
+                        <img src="poster-filmes/pa4.jpg" alt="Homem de Ferro">
+                        <span>Homem de Ferro</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Terror</h3>
+
+                <div class="lista-filmes">
+                    <button class="filme" data-filme="corra">
+                        <img src="poster-filmes/pt1.jpg" alt="Corra!">
+                        <span>Corra!</span>
+                    </button>
+
+                    <button class="filme" data-filme="hereditario">
+                        <img src="poster-filmes/pt2.jpg" alt="Hereditário">
+                        <span>Hereditário</span>
+                    </button>
+
+                    <button class="filme" data-filme="invocacao">
+                        <img src="poster-filmes/pt3.jpg" alt="Invocação do Mal">
+                        <span>Invocação do mal 1</span>
+                    </button>
+
+                    <button class="filme" data-filme="it">
+                        <img src="poster-filmes/pt4.jpg" alt="It: A Coisa">
+                        <span>It: A coisa</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h3>Ficção científica</h3>
+
+                <div class="lista-filmes">
+                    <button class="filme" data-filme="interestelar">
+                        <img src="poster-filmes/pf1.jpg" alt="Interestelar">
+                        <span>Interestelar</span>
+                    </button>
+
+                    <button class="filme" data-filme="oppenheimer">
+                        <img src="poster-filmes/pf2.jpg" alt="Oppenheimer">
+                        <span>Oppenheimer</span>
+                    </button>
+
+                    <button class="filme" data-filme="quarteto">
+                        <img src="poster-filmes/pf3.jpg" alt="Quarteto Fantástico: Primeiros Passos">
+                        <span>Quarteto Fantástico: Primeiros Passos</span>
+                    </button>
+
+                    <button class="filme" data-filme="mickey">
+                        <img src="poster-filmes/pf4.jpg" alt="Mickey 17">
+                        <span>Mickey 17</span>
+                    </button>
+                </div>
+            </section>
+
+        </main>
+
+        
+        <!-- CARD DE INFORMAÇÕES -->
+        <div class="fundo-modal" id="modal-filme">
+
+            <div class="card-filme">
+
+                <!-- Botão para fechar -->
+                <button class="fechar-card" id="fechar-card">X</button>
+
+                <!-- Trailer do filme -->
+                <div class="trailer-card">
+                    <iframe
+                        id="trailer-filme"
+                        src=""
+                        title="Trailer do filme"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <!-- Informações -->
+                <div class="conteudo-card">
+
+                        <h2 id="titulo-card"></h2>
+
+                        <div class="informacoes-card" id="informacoes-card">
+
+                            <span id="classificacao-card"></span>
+
+                            <span id="duracao-card"></span>
+
+                            <span id="genero-card"></span>
+
+                        </div>
+
+                        <!-- Sinopse -->
+                        <div class="sinopse-card">
+
+                            <h3>Sinopse</h3>
+
+                            <p id="sinopse-card"></p>
+
+                        
+
+                        </div>
+
+                    </div>
+
+                </div>
+        </div>
+
+        <footer id="sobre">
+
+            <div class="footer-conteudo">
+
+                <div class="footer-logo">
+                    <div class="logo">
+                        <img src="../img-início/logo.png" alt="Logo Que tal?">
+                        <h2>Que tal?</h2>
+                    </div>
+
+                    <p>
+                        Não sabe o que assistir?<br>
+                        A gente te ajuda a encontrar<br>
+                        sua próxima história favorita.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Navegação</h3>
+                    <a href="../index.html">Início</a>
+                    <a href="indexfilme.html">Filmes</a>
+                    <a href="../série/indexserie.html">Séries</a>
+                </div>
+
+                <div class="footer-contato">
+                    <h3>Contato</h3>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=quetaloficial2026@gmail.com" target="_blank">
+                        Fale conosco
+                    </a>
+                    <a href="https://jdaniel-git.github.io/Projeto-1---Autoria-web/">Quem somos?</a>
+                </div>
+
+            </div>
+
+            <div class="footer-final">
+                <p>Desenvolvido por <strong>Joaquim Daniel e Emily Nunes</strong></p>
+            </div>
+
+        </footer>
+
+        <script src="filmes.js"></script>
+
+    </body>
+</html>
